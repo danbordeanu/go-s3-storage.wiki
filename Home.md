@@ -355,7 +355,8 @@ __!!!TBD!!!__ docker pull ghcr.io/almeriaindustries/s3-storage:latest
 
 ### Run a container (example)
 
-```docker run --rm -it \
+```bash
+docker run --rm -it \
   -p 8080:8080 \
   -v /path/to/data:/data \
   -e S3_AUTH_ENABLED=true \
@@ -364,7 +365,8 @@ __!!!TBD!!!__ docker pull ghcr.io/almeriaindustries/s3-storage:latest
   -e WEB_UI_ENABLED=true \
   -e LOCAL_AUTH_USERNAME=admin \
   -e LOCAL_AUTH_PASSWORD=changeme123 \
-  ghcr.io/almeriaindustries/s3-storage:latest```
+  ghcr.io/almeriaindustries/s3-storage:latest
+```
 
 
 
