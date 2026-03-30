@@ -354,7 +354,8 @@ Official Docker image is published to a container registry.
 __!!!TBD!!!__ docker pull ghcr.io/almeriaindustries/s3-storage:latest
 
 ### Run a container (example)
-docker run --rm -it \
+
+```docker run --rm -it \
   -p 8080:8080 \
   -v /path/to/data:/data \
   -e S3_AUTH_ENABLED=true \
@@ -363,7 +364,7 @@ docker run --rm -it \
   -e WEB_UI_ENABLED=true \
   -e LOCAL_AUTH_USERNAME=admin \
   -e LOCAL_AUTH_PASSWORD=changeme123 \
-  ghcr.io/almeriaindustries/s3-storage:latest
+  ghcr.io/almeriaindustries/s3-storage:latest```
 
 
 
