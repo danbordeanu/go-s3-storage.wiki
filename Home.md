@@ -351,21 +351,24 @@ git clone https://github.com/danbordeanu/go-s3-storage.git
 Official Docker image is published to a container registry.
 
 ### Pull the image
-__!!!TBD!!!__ docker pull ghcr.io/almeriaindustries/s3-storage:latest
+
+```
+docker pull docker.io/danbordeanu/go-s3-storage:latest
+```
 
 ### Run a container (example)
 
 ```bash
 docker run --rm -it \
   -p 8080:8080 \
-  -v /path/to/data:/data \
+  -v /path/to/dir:/data \
   -e S3_AUTH_ENABLED=true \
   -e S3_ACCESS_KEY_ID=your-access-key \
   -e S3_SECRET_ACCESS_KEY=your-secret-key \
   -e WEB_UI_ENABLED=true \
   -e LOCAL_AUTH_USERNAME=admin \
   -e LOCAL_AUTH_PASSWORD=changeme123 \
-  ghcr.io/almeriaindustries/s3-storage:latest
+  docker.io/danbordeanu/go-s3-storage:latest
 ```
 
 
