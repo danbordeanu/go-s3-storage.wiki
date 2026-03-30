@@ -1,7 +1,5 @@
 # S3-Storage Technical Documentation
 
-← Back to Home
-
 ## AWS S3-Compatible Object Storage Server with Web UI
 
 ### About S3-Storage
